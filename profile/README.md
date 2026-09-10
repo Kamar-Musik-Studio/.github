@@ -22,9 +22,9 @@ Selamat datang di profil GitHub resmi **Kamar Musik Studio**! Kami menyediakan l
 
 ## 🛠️ Mengapa Memilih Kamar Musik Studio?
 
-* **Hasil Suara Jernih & Rapi** — Mengoptimalkan potensi mikrofon dan *hardware* tanpa distorsi.
-* **Kontrol Audio Terpisah** — Mengatur volume tiap aplikasi secara mandiri dengan mudah.
-* **Pengerjaan Langsung & Dipandu** — Proses *setting* dilakukan secara *remote* hingga tuntas dan siap pakai.
+* **Hasil Suara Jernih & Rapi** Mengoptimalkan potensi mikrofon dan *hardware* tanpa distorsi.
+* **Kontrol Audio Terpisah** Mengatur volume tiap aplikasi secara mandiri dengan mudah.
+* **Pengerjaan Langsung & Dipandu** Proses *setting* dilakukan secara *remote* hingga tuntas dan siap pakai.
 
 ---
 
